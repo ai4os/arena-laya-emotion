@@ -6,7 +6,6 @@ Classify the emotion of a text (6 classes) with `dair-ai/emotion`, before and af
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install torch
 pip install -r requirements.txt
 ```
 
