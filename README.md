@@ -1,6 +1,6 @@
 # Comparison of Laya fine-tuning on the emotion dataset
 
-Classify the emotion of a text (6 classes) with `dair-ai/emotion`, before and after fine-tuning Laya model.
+Classify the emotion of a text (6 classes) with `dair-ai/emotion`, before and after fine-tuning [Laya System 1 decision model](https://github.com/NandhaKishorM/laya).
 
 ## Setup
 
