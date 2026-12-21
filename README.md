@@ -5,7 +5,6 @@ Classify the emotion of a text (6 classes) with `dair-ai/emotion`, before and af
 ## Setup
 
 ```bash
-cd emotion-laya-fine-tuning
 python -m venv .venv && source .venv/bin/activate
 pip install torch
 pip install -r requirements.txt
@@ -14,6 +13,7 @@ pip install -r requirements.txt
 ## Run
 
 ```bash
+cd emotion-laya-fine-tuning
 python prepare_data.py                                          # 1. get data
 python evaluate.py --model convaiinnovations/laya --name baseline   # 2. baseline accuracy
 python finetune.py --out ./laya-emotion                         # 3. fine-tune
